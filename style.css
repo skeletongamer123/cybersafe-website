@@ -1,0 +1,60 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; line-height: 1.6; background: #f4f7f9; color: #333; }
+
+/* Header */
+header {
+  background: #0d47a1; color: white; padding: 20px 10px;
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+  position: sticky; top: 0; z-index: 100;
+}
+header h1 { font-size: 24px; }
+header nav a {
+  color: white; margin-left: 15px; text-decoration: none; font-weight: bold;
+}
+header nav a:hover { text-decoration: underline; }
+
+/* Hero */
+#hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1591696331113-5c00a1c17f50?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+  color: white; text-align: center; padding: 120px 20px;
+}
+#hero .btn {
+  display: inline-block; margin-top: 20px; padding: 12px 25px;
+  background: #ff9800; color: white; border-radius: 5px; font-weight: bold; text-decoration: none;
+}
+#hero .btn:hover { background: #e68900; }
+
+/* Sections */
+.section { padding: 60px 20px; max-width: 1000px; margin: 20px auto; background: white; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); text-align: center; }
+
+/* Tips Grid */
+.tips-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px; }
+.tip-card { padding: 20px; background: #e3f2fd; border-radius: 10px; transition: transform 0.3s; }
+.tip-card:hover { transform: translateY(-5px); }
+
+/* Case Studies Grid */
+.case-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 30px; }
+.case-card { padding: 20px; background: #fff3e0; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); transition: transform 0.3s; }
+.case-card:hover { transform: translateY(-5px); }
+
+/* Lists & Links */
+ul { list-style: inside disc; text-align: left; margin: 20px auto; max-width: 600px; }
+a { color: #0d47a1; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Form */
+form { display: flex; flex-direction: column; max-width: 400px; margin: 20px auto; }
+input, textarea { margin: 10px 0; padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+button { padding: 12px; border: none; border-radius: 5px; background: #0d47a1; color: white; cursor: pointer; }
+button:hover { background: #073c8a; }
+
+/* Footer */
+footer { text-align: center; padding: 15px; background: #0d47a1; color: white; margin-top: 30px; }
+
+/* Responsive */
+@media(max-width: 600px) {
+  header { flex-direction: column; }
+  header nav a { margin: 5px 0; }
+}
